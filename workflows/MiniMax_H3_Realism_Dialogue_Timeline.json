@@ -5338,11 +5338,11 @@
       ],
       "flags": {},
       "order": 43,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 2",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -5391,7 +5391,7 @@
       ],
       "flags": {},
       "order": 83,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 2",
       "widgets_values": [
         "character"
@@ -5447,11 +5447,11 @@
       ],
       "flags": {},
       "order": 44,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 3",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -5500,7 +5500,7 @@
       ],
       "flags": {},
       "order": 91,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 3",
       "widgets_values": [
         "character"
@@ -5556,11 +5556,11 @@
       ],
       "flags": {},
       "order": 45,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 4",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -5609,7 +5609,7 @@
       ],
       "flags": {},
       "order": 101,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 4",
       "widgets_values": [
         "character"
@@ -5665,11 +5665,11 @@
       ],
       "flags": {},
       "order": 46,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 5",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -5718,7 +5718,7 @@
       ],
       "flags": {},
       "order": 74,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 5",
       "widgets_values": [
         "item"
@@ -5774,11 +5774,11 @@
       ],
       "flags": {},
       "order": 47,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 6",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -5827,7 +5827,7 @@
       ],
       "flags": {},
       "order": 84,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 6",
       "widgets_values": [
         "location"
@@ -5883,11 +5883,11 @@
       ],
       "flags": {},
       "order": 48,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 7",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -5936,7 +5936,7 @@
       ],
       "flags": {},
       "order": 92,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 7",
       "widgets_values": [
         "location"
@@ -5992,11 +5992,11 @@
       ],
       "flags": {},
       "order": 49,
-      "mode": 0,
+      "mode": 4,
       "title": "Pack 8",
       "widgets_values": [
         "",
-        false
+        true
       ],
       "properties": {
         "Node name for S&R": "BExplainsLoadRefPack"
@@ -6045,7 +6045,7 @@
       ],
       "flags": {},
       "order": 102,
-      "mode": 0,
+      "mode": 4,
       "title": "Role 8",
       "widgets_values": [
         "audio"
@@ -6143,7 +6143,7 @@
       "mode": 0,
       "title": "Pick your characters",
       "widgets_values": [
-        "**Pick a pack** in each slot you need and turn **enabled** on. Unused slots: enabled off.\n\nSlots run 1 → 8, so the first enabled image pack is **Picture 1**, the next **Picture 2**…\n\n**Roles:** character, item, outfit, location for pictures; motion for a video; audio for a voice.\n\nPress **R** after saving a new pack.\n\nThe **Picture map** below fills in after a run."
+        "**Slot 1 is on.** Pick a pack in it. Then load your line in the **Dialogue** group, or select that group and press **Ctrl+B** to bypass it, and you can run.\n\n**Need more?** Slots 2 to 8 start bypassed (purple). Select a slot's **Pack** and **Role** together, press **Ctrl+B**, then pick a pack. Don't leave a slot switched on with no pack: ComfyUI won't make the video.\n\nThe first image pack that is on is **Picture 1**, the next is **Picture 2**, and so on.\n\n**Roles:** character, item, outfit, location or reference for pictures; motion for a video; audio for a voice.\n\nPress **R** after saving a new pack.\n\nThe **Picture map** below fills in after a run."
       ],
       "color": "#432",
       "bgcolor": "#653",
