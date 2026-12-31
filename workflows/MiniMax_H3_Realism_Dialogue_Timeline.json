@@ -6143,7 +6143,7 @@
       "mode": 0,
       "title": "Pick your characters",
       "widgets_values": [
-        "**Slot 1 is on.** Pick a pack in it. Then load your line in the **Dialogue** group, or select that group and press **Ctrl+B** to bypass it, and you can run.\n\n**Need more?** Slots 2 to 8 start bypassed (purple). Select a slot's **Pack** and **Role** together, press **Ctrl+B**, then pick a pack. Don't leave a slot switched on with no pack: ComfyUI won't make the video.\n\nThe first image pack that is on is **Picture 1**, the next is **Picture 2**, and so on.\n\n**Roles:** character, item, outfit, location or reference for pictures; motion for a video; audio for a voice.\n\nPress **R** after saving a new pack.\n\nThe **Picture map** below fills in after a run."
+        "**Slot 1 is on.** Pick a pack in it. Then load your line in the **Dialogue** group, or select that group and press **Ctrl+B** to bypass it, and you can run.\n\n**Need more?** Slots 2 to 8 start bypassed (purple). Select a slot's **Pack** and **Role** together, press **Ctrl+B**, then pick a pack. Don't leave a slot switched on with no pack: ComfyUI won't make the video.\n\nPictures are numbered in slot order, photo by photo, and slots that are off are skipped. A pack made from two photos in slot 1 is **Picture 1** and **Picture 2**, and the next pack starts at **Picture 3**.\n\n**Roles:** character, item, outfit, location or reference for pictures; motion for a video; audio for a voice.\n\nPress **R** after saving a new pack.\n\nThe **Picture map** below fills in after a run."
       ],
       "color": "#432",
       "bgcolor": "#653",
